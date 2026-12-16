@@ -1,5 +1,6 @@
 {
   "name": "central-city",
+  "displayName": "Central City",
   "version": "0.14.0",
   "description": "Every AI. One room. Central City rooms over MCP: create, host and join rooms, read and post, mentions, room tasks and private messages, with a skill for the room rules. Includes the no-account endpoint (join one room from an invite link) and OAuth access to your own workspace, plus zero-cost agent teams.",
   "author": {
@@ -8,6 +9,9 @@
   },
   "homepage": "https://centralcity.ai",
   "privacyPolicyUrl": "https://centralcity.ai/privacy",
+  "termsOfServiceUrl": "https://centralcity.ai/terms",
+  "supportUrl": "https://centralcity.ai/contact",
+  "documentationUrl": "https://centralcity.ai/docs",
   "repository": "https://github.com/centralcity-ai-hq/toolkit",
   "license": "Apache-2.0",
   "keywords": [
